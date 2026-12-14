@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>자격증 상세 정보 | Certificate Web</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
@@ -14,27 +15,55 @@
 
             <div class="department">
                 <p>학과</p>
-                <a href="computer.html">컴퓨터 학과</a>
-                <a href="electronic.html">전기 공학과</a>
-                <a href="machine.html">기계 학과</a>
-                <a href="architecture.html">건축 학과</a>
+                <div class="engineering">
+                    <p> 공학계열 <span> ▼</span></p>
+                    <div class="engineering_list">
+                        <a href="computer.html">컴퓨터공학과</a>
+                        <a href="electrical.html">전기공학과</a>
+                        <a href="mechanical.html">기계공학과</a>
+                        <a href="architecture.html">건축공학과</a>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="content">
             <div class="top_header">
                 <div class="page_title">
-                    <h1>홈</h1>
+                    <h1>자격증 상세 정보</h1>
                 </div>
                 <div class="header_info">
-                    <p>현재 날짜</p>
+                    <p id="current_date"></p>
                 </div>
             </div>
 
             <div class="main_content">
+                <div class="information">
+                    <h2 id="certificate_name">자격증 이름</h2>
+                    <p id="certificate_department">관련 학과</p>
+                    <p id="certificate_description">자격증 소개</p>
+                </div>
 
+                <div class="certificate_section">
+                    <h2>자격증 상세 정보</h2>
+
+                    <div class="certificate_container">
+                        <div class="certificate_card">
+                            <h3>시험 과목</h3>
+                            <p id="certificate_subject">시험 과목 정보</p>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>응시 자격</h3>
+                            <p id="certificate_qualification">응시 자격 정보</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
+    <script src="sidebar.js"></script>
+    <script src="hover.js"></script>
+    <script src="certificate_detail.js"></script>
 </body>
 </html>

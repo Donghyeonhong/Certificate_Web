@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>컴퓨터 학과 자격증</title>
+    <title>컴퓨터공학과 자격증</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,27 +15,128 @@
 
             <div class="department">
                 <p>학과</p>
-                <a href="computer.html">컴퓨터 학과</a>
-                <a href="electronic.html">전기 공학과</a>
-                <a href="machine.html">기계 학과</a>
-                <a href="architecture.html">건축 학과</a>
+                <div class="engineering">
+                    <p> 공학계열 <span> ▼</span></p>
+
+                    <div class="engineering_list">
+                        <a href="computer.html" class="active">컴퓨터공학과</a><br>
+                        <a href="electrical.html">전기공학과</a><br>
+                        <a href="mechanical.html">기계공학과</a><br>
+                        <a href="architecture.html">건축공학과</a>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="content">
             <div class="top_header">
                 <div class="page_title">
-                    <h1>홈</h1>
+                    <h1>컴퓨터공학과</h1>
                 </div>
                 <div class="header_info">
-                    <p>현재 날짜</p>
+                    <p id="current_date"></p>
                 </div>
             </div>
 
             <div class="main_content">
+                <div class="information">
+                    <h2>컴퓨터공학과 소개</h2>
+                    <p>소프트웨어부터 인공지능까지, 미래 기술을 만들어가는 학문</p>
+                    <p>컴퓨터 시스템과 소프트웨어의 원리를 이해하고 프로그래밍, 데이터베이스, 인공지능, 네트워크 등 다양한 기술을 학습하는 학문 분야입니다.</p>
+                </div>
 
+                <div class="certificate_section">
+                    <h2>컴퓨터공학과 추천 자격증</h2>
+                    <p>컴퓨터공학과 전공 지식과 진로에 도움이 되는 자격증을 소개합니다.</p>
+
+                    <div class="certificate_container">
+                        <div class="certificate_card">
+                            <h3>정보처리기사</h3>
+                            <p>소프트웨어 개발 및 정보시스템 관련 전문 지식을 평가하는 국가기술자격입니다.</p>
+
+                            <div class="certificate_info">
+                                <p>자격증 종류 : 국가기술자격</p>
+                                <p>관련 분야 : 소프트웨어 개발</p>
+                                <p>활용 분야 : IT 기업, 공공기관, 정보시스템 개발</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>SQL 개발자(SQLD)</h3>
+                            <p>데이터베이스와 SQL에 대한 기본적인 지식 및 활용 능력을 평가하는 자격입니다.</p>
+
+                            <div class="certificate_info">
+                                <p>자격증 종류 : 국가공인 민간자격</p>
+                                <p>관련 분야 : 데이터베이스, SQL</p>
+                                <p>활용 분야 : 데이터 분석, DB 관리, 백엔드 개발</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>리눅스마스터 2급</h3>
+                            <p>리눅스 운영체제의 이해와 시스템 활용 능력을 평가하는 자격입니다.</p>
+
+                            <div class="certificate_info">
+                                <p>자격증 종류 : 국가공인 민간자격</p>
+                                <p>관련 분야 : 운영체제, 서버 관리</p>
+                                <p>활용 분야 : 서버 운영, 시스템 관리, 클라우드 분야</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>네트워크관리사 2급</h3>
+                            <p>네트워크 관련 지식과 네트워크 구축 및 관리 능력을 평가하는 자격입니다.</p>
+
+                            <div class="certificate_info">
+                                <p>자격증 종류 : 국가공인 민간자격</p>
+                                <p>관련 분야 : 네트워크, 통신</p>
+                                <p>활용 분야 : 네트워크 운영, IT 인프라 관리</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="career_section">
+                    <h2>이런 학생에게 추천해요!</h2>
+                    <p>관심 있는 진로에 따라 적합한 자격증을 선택해 보세요.</p>
+
+                    <div class="career_container">
+                        <div class="career_card">
+                            <h3>소프트웨어 개발자</h3>
+                            <p>정보처리기사</p>
+                            <p>소프트웨어 개발과 정보시스템에 대한 전반적인 지식을 쌓고 싶은 학생</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>데이터베이스 엔지니어</h3>
+                            <p>SQLD</p>
+                            <p>데이터베이스 설계와 SQL 활용 능력을 키우고 싶은 학생</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>시스템 엔지니어</h3>
+                            <p>리눅스마스터 2급</p>
+                            <p>운영체제와 서버 관리에 관심이 있는 학생</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>네트워크 엔지니어</h3>
+                            <p>네트워크관리사 2급</p>
+                            <p>네트워크 구축과 관리 분야로 진출하고 싶은 학생</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
+        
+        <div class="footer">
+            <h3>Certificate Web</h3>
+            <p>공학계열 학과별 추천 자격증 탐구 웹사이트</p>
+            <p>대학생의 진로 탐색과 자격증 준비를 위한 정보 제공</p>
+            <p>© 2026 Certificate Web</p>
+        </div>
     </div>
+    <script src="sidebar.js"></script>
+    <script src="hover.js"></script>
 </body>
 </html>

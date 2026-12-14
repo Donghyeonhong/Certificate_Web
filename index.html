@@ -15,94 +15,183 @@
 
             <div class="department">
                 <p>학과</p>
-                <a href="computer.html">컴퓨터 학과</a>
-                <a href="electronic.html">전기 공학과</a>
-                <a href="machine.html">기계 학과</a>
-                <a href="architecture.html">건축 학과</a>
+                <div class="engineering">
+                    <p> 공학계열 <span> ▼</span></p>
+                    <div class="engineering_list">
+                        <a href="computer.html">컴퓨터공학과</a><br>
+                        <a href="electrical.html">전기공학과</a><br>
+                        <a href="mechanical.html">기계공학과</a><br>
+                        <a href="architecture.html">건축공학과</a>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="content">
             <div class="top_header">
                 <div class="page_title">
-                    <h1>홈</h1>
+                    <h1>공학계열 자격증 가이드</h1>
                 </div>
+
+                <div class="header_search">
+                    <input type="text" id="certificate_input"
+                        placeholder="자격증 이름을 검색하세요.">
+
+                    <button id="search_button">검색</button>
+                </div>
+
                 <div class="header_info">
-                    <p>현재 날짜</p>
+                    <p id="current_date"></p>
                 </div>
             </div>
 
+            <div id="search_result"></div>
+
             <div class="main_content">
-                <div class="guide">
-                    <h3> 대학생을 위한 자격증 탐구 </h3>
-                    <p> 나의 경쟁력을 높여줄 자격증을 찾아보세요.</p>
+                <div class="recommendation">
+                    <h2> 학과별 추천 자격증 </h2>
+                    <p> 나의 전공과 관련된 자격증을 확인해 보세요. </p>
                 </div>
+
+                <div class="department_container">
+                    <a href="computer.html">
+                        <div class="department_card">
+                            <h3> 컴퓨터공학과 </h3>
+                            <p> IT 및 소프트웨어 분야 추천 자격증 </p>
+                            <p class="more">자세히 보기 →</p>
+                        </div>
+                    </a>
+                    
+                    <a href="electrical.html">
+                        <div class="department_card">
+                            <h3> 전기공학과 </h3>
+                            <p> 전기 및 전력 분야 추천 자격증 </p>
+                            <p class="more">자세히 보기 →</p>
+                        </div>
+                    </a>
+
+                    <a href="mechanical.html">
+                        <div class="department_card">
+                            <h3> 기계공학과 </h3>
+                            <p> 기계 설계 및 생산 분야 추천 자격증 </p>
+                            <p class="more">자세히 보기 →</p>
+                        </div>
+                    </a>
+
+                    <a href="architecture.html">
+                        <div class="department_card">
+                            <h3> 건축공학과 </h3>
+                            <p> 건축 및 시공 분야 추천 자격증 </p>
+                            <p class="more">자세히 보기 →</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="certificate_search">
+                    <h2>학과별 자격증 찾기</h2>
+                    <p>관심 있는 학과를 선택하면 추천 자격증을 확인할 수 있습니다.</p>
+
+                    <select id="department_select">
+                        <option value="">학과 선택</option>
+                        <option value="computer">컴퓨터공학과</option>
+                        <option value="electrical">전기공학과</option>
+                        <option value="mechanical">기계공학과</option>
+                        <option value="architecture">건축공학과</option>
+                    </select>
+
+                    <div id="certificate_result">
+                    </div>
+                </div>
+
                 <div class="section_title">
-                    <h2>인기 자격증 TOP 10</h2>
+                    <h2>대학생 추천 자격증 TOP 10</h2>
+                    <p>대학생의 취업 준비와 실무 역량 향상에 도움이 되는 추천 자격증 TOP 10입니다.</p>
                 </div>
                 
                 <div class="popular_container">
                     <div class="popular">
                         <p>1위</p>
                         <h3> 컴퓨터활용능력 1급 </h3>
+                        <p class="popular_description">
+                            컴퓨터 활용 및 사무 자동화 능력을 평가하는 국가기술자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>2위</p>
                         <h3> 컴퓨터활용능력 2급 </h3>
+                        <p class="popular_description">
+                            스프레드시트 활용 능력과 사무 업무 처리 능력을 평가하는 국가기술자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>3위</p>
                         <h3> 한국사능력검정시험 </h3>
+                        <p class="popular_description">
+                            한국사의 흐름과 역사적 사건에 대한 이해도를 평가하는 시험
+                        </p>
                     </div>
                     <div class="popular">
                         <p>4위</p>
                         <h3> SQL 개발자(SQLD) </h3>
+                        <p class="popular_description">
+                            데이터베이스와 SQL 활용에 관한 기본 지식을 평가하는 자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>5위</p>
                         <h3> 데이터분석 준전문가(ADsP) </h3>
+                        <p class="popular_description">
+                            데이터 분석 기획과 데이터 분석 기초 역량을 평가하는 자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>6위</p>
                         <h3> 정보처리기사 </h3>
+                        <p class="popular_description">
+                            소프트웨어 개발과 정보시스템 구축에 필요한 전문 지식을 평가하는 국가기술자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>7위</p>
                         <h3> 전산회계 1급 </h3>
+                        <p class="popular_description">
+                            기업의 회계 처리와 세무 관련 실무 능력을 평가하는 자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>8위</p>
                         <h3> GTQ 그래픽기술자격 </h3>
+                        <p class="popular_description">
+                            그래픽 디자인과 이미지 편집 프로그램 활용 능력을 평가하는 자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>9위</p>
                         <h3> 워드프로세서 </h3>
+                        <p class="popular_description">
+                            문서 작성과 편집 등 사무 문서 처리 능력을 평가하는 국가기술자격
+                        </p>
                     </div>
                     <div class="popular">
                         <p>10위</p>
                         <h3> ERP정보관리사 </h3>
+                        <p class="popular_description">
+                            기업의 생산, 회계, 인사 등 경영 정보 시스템 활용 능력을 평가하는 자격
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
+
+        <div class="footer">
+            <h3>Certificate Web</h3>
+            <p>공학계열 학과별 추천 자격증 탐구 웹사이트</p>
+            <p>대학생의 진로 탐색과 자격증 준비를 위한 정보 제공</p>
+            <p>© 2026 Certificate Web</p>
+        </div>
     </div>
-
-    <script>
-        let popular = document.querySelectorAll(".popular");
-
-        popular.forEach(function(card){
-            card.addEventListener("mouseover", function(){
-                card.style.backgroundColor = "skyblue";
-                card.style.transform = "translateY(-5px)";
-            });
-
-            card.addEventListener("mouseout", function(){
-                card.style.backgroundColor = "white";
-                card.style.transform = "translateY(0px)";
-            });
-        });
-
-        
-    </script>
+    <script src="certificate.js"></script>
+    <script src="hover.js"></script>
+    <script src="sidebar.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>건축 학과 자격증</title>
+    <title>건축공학과 자격증</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,27 +15,122 @@
 
             <div class="department">
                 <p>학과</p>
-                <a href="computer.html">컴퓨터 학과</a>
-                <a href="electronic.html">전기 공학과</a>
-                <a href="machine.html">기계 학과</a>
-                <a href="architecture.html">건축 학과</a>
+                <div class="engineering">
+                    <p> 공학계열 <span> ▼</span></p>
+                    <div class="engineering_list">
+                        <a href="computer.html">컴퓨터공학과</a><br>
+                        <a href="electrical.html">전기공학과</a><br>
+                        <a href="mechanical.html">기계공학과</a><br>
+                        <a href="architecture.html" class="active">건축공학과</a>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="content">
             <div class="top_header">
                 <div class="page_title">
-                    <h1>홈</h1>
+                    <h1>건축공학과</h1>
                 </div>
                 <div class="header_info">
-                    <p>현재 날짜</p>
+                    <p id="current_date"></p>
                 </div>
             </div>
 
             <div class="main_content">
+                <div class="information">
+                    <h2>건축공학과 소개</h2>
+                    <p>안전하고 효율적인 건축 공간을 설계하고 만드는 학문</p>
+                    <p>건축공학은 건축물의 구조와 시공, 재료 및 설비 등에 관한 공학적 원리를 학습하는 학문 분야입니다. 건축물이 안전하고 효율적으로 건설될 수 있도록 설계와 시공, 유지관리 기술을 연구하며 건설 산업의 발전에 기여합니다.</p>
+                </div>
 
+                <div class="certificate_section">
+                    <h2>건축공학과 추천 자격증</h2>
+                    <p>건축 및 건설 분야의 전문성을 높이는 데 도움이 되는 자격증입니다.</p>
+
+                    <div class="certificate_container">
+
+                        <div class="certificate_card">
+                            <h3>건축기사</h3>
+                            <p>건축물의 설계와 시공, 구조 및 건축 전반에 관한 전문 지식을 평가하는 자격증입니다.</p>
+                            <div class="certificate_info">
+                                <p>자격 구분 : 국가기술자격</p>
+                                <p>주요 분야 : 건축 설계, 시공</p>
+                                <p>관련 분야 : 건축 설계, 건설 현장 관리</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>건축산업기사</h3>
+                            <p>건축 시공과 건축물의 관리 등에 필요한 실무 능력을 평가하는 자격증입니다.</p>
+                            <div class="certificate_info">
+                                <p>자격 구분 : 국가기술자격</p>
+                                <p>주요 분야 : 건축 시공, 관리</p>
+                                <p>관련 분야 : 건축 시공, 건설업</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>실내건축기사</h3>
+                            <p>실내 공간의 계획과 설계, 시공 및 마감에 관한 전문 지식을 평가하는 자격증입니다.</p>
+                            <div class="certificate_info">
+                                <p>자격 구분 : 국가기술자격</p>
+                                <p>주요 분야 : 실내 설계, 인테리어</p>
+                                <p>관련 분야 : 인테리어 설계, 실내 시공</p>
+                            </div>
+                        </div>
+
+                        <div class="certificate_card">
+                            <h3>건설안전기사</h3>
+                            <p>건설 현장의 안전 관리와 사고 예방에 필요한 전문 지식을 평가하는 자격증입니다.</p>
+                            <div class="certificate_info">
+                                <p>자격 구분 : 국가기술자격</p>
+                                <p>주요 분야 : 건설 안전, 산업 안전</p>
+                                <p>관련 분야 : 건설 현장 안전 관리</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="career_section">
+                    <h2>관련 진로 분야</h2>
+                    <p>건축공학 전공 지식과 자격증을 활용할 수 있는 다양한 진로입니다.</p>
+
+                    <div class="career_container">
+
+                        <div class="career_card">
+                            <h3>건축 설계 엔지니어</h3>
+                            <p>건축물의 설계 도면을 작성하고 공간과 구조를 계획하는 업무를 수행합니다.</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>건축 시공 기술자</h3>
+                            <p>건축 현장에서 공사 진행과 시공 품질을 관리하는 업무를 수행합니다.</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>실내건축 디자이너</h3>
+                            <p>실내 공간의 기능과 디자인을 고려하여 공간을 계획하고 설계합니다.</p>
+                        </div>
+
+                        <div class="career_card">
+                            <h3>건설 안전 관리자</h3>
+                            <p>건설 현장의 위험 요소를 점검하고 안전사고 예방 및 관리를 담당합니다.</p>
+                        </div>
+
+                    </div>
+                </div>
             </div>
         </div>
+        
+        <div class="footer">
+            <h3>Certificate Web</h3>
+            <p>공학계열 학과별 추천 자격증 탐구 웹사이트</p>
+            <p>대학생의 진로 탐색과 자격증 준비를 위한 정보 제공</p>
+            <p>© 2026 Certificate Web</p>
+        </div>
     </div>
+    <script src="sidebar.js"></script>
+    <script src="hover.js"></script>
 </body>
 </html>

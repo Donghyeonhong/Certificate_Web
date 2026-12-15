@@ -59,17 +59,20 @@ career.forEach(function(card){
     });
 });
 
-for (let i = 0; i < certificate_cards.length; i++) {
-    certificate_cards[i].addEventListener("click", function() {
-        let name = certificate_cards[i].querySelector("h3").textContent;
+if (document.querySelector("#certificate_name") == null) {
 
-        if (name == "SQL 개발자(SQLD)") {
-            name = "SQLD";
-        } else if (name == "소방설비기사(전기분야)") {
-            name = "소방설비기사";
-        }
+    for (let i = 0; i < certificate_cards.length; i++) {
+        certificate_cards[i].addEventListener("click", function() {
+            let name = certificate_cards[i].querySelector("h3").textContent;
 
-        location.href = "certificate_detail.html?name=" +
-        encodeURIComponent(name);
-    });
+            if (name == "SQL 개발자(SQLD)") {
+                name = "SQLD";
+            } else if (name == "소방설비기사(전기분야)") {
+                name = "소방설비기사";
+            }
+
+            location.href = "certificate_detail.html?name=" +
+                encodeURIComponent(name);
+        });
+    }
 }
